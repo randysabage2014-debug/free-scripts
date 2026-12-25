@@ -9,6 +9,7 @@ The scripts from the videos on @stoplossbot (TikTok, Instagram, YouTube).
 | SLIP | `slippage_check.py` | Works out what slippage really costs on a trade |
 | LIAR | `lie_detector.py` | Four ways a backtest can fool you |
 | BUG | `one_line_bug.py` | The missing line that empties a bot's account |
+| COIN | `talent_show.py` | 1,000 coin-flip bots: why the best tryout can be pure luck |
 
 **How to use one:** click the file, press the download button, then run `python filename.py`.
 
